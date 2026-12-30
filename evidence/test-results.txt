@@ -1,0 +1,15 @@
+=== BASELINE (commit e545e5c) ===
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+
+=== CHARACTERIZATION TESTS ADDED (commit ed1e196) ===
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+
+=== AFTER EXTRACTING server/bookings.js ===
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+git diff --stat -- tests: (empty)
